@@ -1,8 +1,8 @@
-# Kuis Adaptif RPG V4 — Laravel + SQLite
+# Kuis Adaptif RPG V2 — Laravel + SQLite
 
-Pengembangan prototipe HTML Kuis Adaptif RPG V3 menjadi aplikasi pembelajaran berbasis Laravel 12 dan SQLite. Aplikasi menggabungkan kuis adaptif dengan gamifikasi RPG untuk membantu mahasiswa mempelajari struktur data melalui 8 topik dan 48 soal, dengan desain dasar prototipe V3 tetap dipertahankan.
+Pengembangan aplikasi pembelajaran berbasis Laravel 12 dan SQLite. Aplikasi menggabungkan kuis adaptif dengan gamifikasi RPG untuk membantu mahasiswa mempelajari struktur data melalui 8 topik dan 48 soal, dengan desain dasar prototipe V3 tetap dipertahankan.
 
-Repository: [Kuis-Adaptif-RPG-V2](https://github.com/pringlesoon/Kuis-Adaptif-RPG-V2). Nama repository V2 berbeda dari versi aplikasi V4.
+Repository: [Kuis-Adaptif-RPG-V2](https://github.com/pringlesoon/Kuis-Adaptif-RPG-V2).
 
 ## Fitur (F1–F8)
 
