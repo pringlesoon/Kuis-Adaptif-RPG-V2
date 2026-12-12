@@ -1,0 +1,776 @@
+{
+  "TOPIK": [
+    {
+      "id": "array",
+      "nama": "Array",
+      "desc": "Kumpulan elemen sejenis yang tersimpan berurutan dan diakses lewat indeks.",
+      "warna": "#F97316",
+      "latar": "#FFEDD5",
+      "ikon": "topik"
+    },
+    {
+      "id": "string",
+      "nama": "String",
+      "desc": "Rangkaian karakter: cara teks disimpan, diukur, dan digabungkan.",
+      "warna": "#EC4899",
+      "latar": "#FCE7F3",
+      "ikon": "buku"
+    },
+    {
+      "id": "matriks",
+      "nama": "Matriks",
+      "desc": "Data dua dimensi dalam baris dan kolom, seperti tabel angka.",
+      "warna": "#2563EB",
+      "latar": "#DBEAFE",
+      "ikon": "topik"
+    },
+    {
+      "id": "pointer",
+      "nama": "Pointer dan Node",
+      "desc": "Alamat memori dan simpul data — fondasi struktur berantai.",
+      "warna": "#A855F7",
+      "latar": "#F3E8FF",
+      "ikon": "target"
+    },
+    {
+      "id": "linkedlist",
+      "nama": "Linked List",
+      "desc": "Node-node yang saling terhubung lewat pointer, tanpa harus berurutan di memori.",
+      "warna": "#0E7C7B",
+      "latar": "#E6F6F5",
+      "ikon": "ulang"
+    },
+    {
+      "id": "stackqueue",
+      "nama": "Stack dan Queue",
+      "desc": "Tumpukan LIFO dan antrean FIFO untuk mengatur urutan data.",
+      "warna": "#CA8A04",
+      "latar": "#FEF9C3",
+      "ikon": "buku"
+    },
+    {
+      "id": "tree",
+      "nama": "Tree",
+      "desc": "Struktur bercabang dari akar sampai daun untuk data berjenjang.",
+      "warna": "#16A34A",
+      "latar": "#DCFCE7",
+      "ikon": "daun"
+    },
+    {
+      "id": "graph",
+      "nama": "Graph",
+      "desc": "Simpul dan sisi yang memodelkan hubungan, seperti peta dan jaringan.",
+      "warna": "#0284C7",
+      "latar": "#E0F2FE",
+      "ikon": "kemajuan"
+    }
+  ],
+  "BANK": {
+    "array": [
+      [
+        1,
+        "Apa ciri utama sebuah array?",
+        [
+          "Elemen sejenis tersimpan berurutan di memori dan diakses lewat indeks",
+          "Ukurannya selalu berubah-ubah sendiri",
+          "Hanya bisa menyimpan data bertipe string",
+          "Elemennya tersebar acak di memori"
+        ],
+        0,
+        "Array menyimpan elemen dengan tipe yang sama secara berurutan di memori. Karena berurutan, setiap elemen bisa dijangkau langsung memakai nomor indeksnya.",
+        "Ingat bagaimana kamu mengambil elemen ke-3 dari sebuah daftar bernomor."
+      ],
+      [
+        1,
+        "Dalam bahasa C dan Java, indeks pertama sebuah array adalah…",
+        [
+          "1",
+          "0",
+          "-1",
+          "Tergantung isi arraynya"
+        ],
+        1,
+        "Penomoran indeks array di C dan Java mulai dari 0, jadi elemen pertama ada di indeks 0 dan elemen terakhir ada di indeks jumlah elemen dikurangi 1.",
+        "Elemen pertama bukan nomor satu."
+      ],
+      [
+        2,
+        "Jika <code>int a[5] = {3, 7, 1, 9, 4}</code>, maka nilai <code>a[2]</code> adalah…",
+        [
+          "7",
+          "1",
+          "9",
+          "3"
+        ],
+        1,
+        "Indeks mulai dari 0: a[0]=3, a[1]=7, a[2]=1. Jadi a[2] adalah elemen ketiga, yaitu 1.",
+        "Hitung mulai dari indeks 0, bukan 1."
+      ],
+      [
+        2,
+        "Kompleksitas waktu untuk mengakses satu elemen array berdasarkan indeksnya adalah…",
+        [
+          "O(n)",
+          "O(1)",
+          "O(log n)",
+          "O(n²)"
+        ],
+        1,
+        "Alamat elemen dihitung langsung dari rumus alamat awal ditambah indeks dikali ukuran tipe data, jadi waktunya tetap: O(1), berapapun indeksnya.",
+        "Alamatnya bisa dihitung langsung dengan rumus, tanpa menelusuri."
+      ],
+      [
+        3,
+        "Array <code>int</code> berisi 10 elemen tersimpan mulai alamat 1000. Setiap <code>int</code> berukuran 4 byte. Alamat elemen berindeks 6 adalah…",
+        [
+          "1006",
+          "1024",
+          "1040",
+          "1060"
+        ],
+        1,
+        "Alamat = alamat awal + indeks × ukuran elemen = 1000 + 6 × 4 = 1024.",
+        "Pakai rumus: alamat awal + indeks × ukuran satu elemen."
+      ],
+      [
+        3,
+        "Kelemahan utama array statis saat menyisipkan elemen baru di tengah adalah…",
+        [
+          "Semua elemen setelah posisi sisip harus digeser",
+          "Elemen tidak bisa lagi diakses lewat indeks",
+          "Ukuran array otomatis membesar",
+          "Indeks berubah menjadi huruf"
+        ],
+        0,
+        "Karena elemen array harus tetap berurutan di memori, menyisipkan di tengah memaksa elemen setelahnya digeser satu tempat — pekerjaan yang mahal untuk array besar.",
+        "Bayangkan menyelipkan buku di tengah rak yang penuh."
+      ]
+    ],
+    "string": [
+      [
+        1,
+        "Pada dasarnya, sebuah string adalah…",
+        [
+          "Array dari karakter",
+          "Satu angka desimal panjang",
+          "Satu pointer tanpa isi",
+          "Nilai benar atau salah"
+        ],
+        0,
+        "String adalah rangkaian karakter yang disimpan berurutan, pada dasarnya sebuah array karakter. Di C, rangkaian ini diakhiri karakter khusus penanda akhir.",
+        "Teks tersusun dari banyak karakter yang berjejer."
+      ],
+      [
+        1,
+        "Karakter yang menandai akhir string dalam bahasa C adalah…",
+        [
+          "<code>'\\n'</code>",
+          "<code>'\\0'</code>",
+          "<code>'#'</code>",
+          "<code>';'</code>"
+        ],
+        1,
+        "String di C diakhiri karakter null '\\0'. Fungsi-fungsi string berhenti membaca saat menemukan karakter ini.",
+        "Namanya mirip angka nol."
+      ],
+      [
+        2,
+        "Hasil fungsi <code>strlen(\"data\")</code> dalam bahasa C adalah…",
+        [
+          "5",
+          "4",
+          "3",
+          "0"
+        ],
+        1,
+        "strlen menghitung karakter yang terlihat saja, tanpa karakter penutup '\\0'. Kata \"data\" punya 4 huruf, jadi hasilnya 4 — walau memori yang dipakai 5 byte.",
+        "Hitung hurufnya saja, jangan ikutkan penutupnya."
+      ],
+      [
+        2,
+        "Operasi menggabungkan dua string menjadi satu disebut…",
+        [
+          "Parsing",
+          "Konkatenasi",
+          "Hashing",
+          "Traversing"
+        ],
+        1,
+        "Penggabungan string disebut konkatenasi, misalnya \"Struktur\" digabung \"Data\" menjadi \"StrukturData\".",
+        "Istilahnya juga dipakai saat menyambung dua teks dengan operator +."
+      ],
+      [
+        3,
+        "Cara yang benar untuk membandingkan isi dua string di C adalah…",
+        [
+          "Memakai operator == pada nama arraynya",
+          "Memakai fungsi seperti strcmp()",
+          "Mengurutkan kedua string dulu",
+          "Mengubah string menjadi angka"
+        ],
+        1,
+        "Operator == pada nama array membandingkan alamatnya, bukan isinya. Fungsi strcmp() membandingkan karakter satu per satu dan memberi tahu mana yang lebih dulu menurut urutan abjad.",
+        "Nama array di C sebenarnya menunjuk alamat awalnya."
+      ],
+      [
+        3,
+        "String yang bersifat immutable artinya…",
+        [
+          "Tidak bisa dibaca program lain",
+          "Isinya tidak bisa diubah setelah dibuat; perubahan menghasilkan string baru",
+          "Selalu berisi string kosong",
+          "Hanya boleh berisi satu karakter"
+        ],
+        1,
+        "Di bahasa seperti Java dan Python, string bersifat immutable: mengubah satu karakter sebenarnya membuat string baru, string lama tetap seperti semula.",
+        "Immutable artinya tidak bisa diubah di tempat."
+      ]
+    ],
+    "matriks": [
+      [
+        1,
+        "Sebuah matriks pada dasarnya adalah…",
+        [
+          "Array dua dimensi",
+          "Daftar node berantai",
+          "Tumpukan data LIFO",
+          "Kumpulan sisi dan simpul"
+        ],
+        0,
+        "Matriks adalah array dua dimensi: data disusun dalam baris dan kolom, dan setiap elemen dijangkau dengan dua indeks.",
+        "Bayangkan tabel dengan baris dan kolom."
+      ],
+      [
+        1,
+        "Dalam notasi matematika, elemen pada baris ke-i dan kolom ke-j ditulis…",
+        [
+          "a_ji",
+          "a_ij",
+          "a_i + a_j",
+          "a(i,j) saja tanpa urutan"
+        ],
+        1,
+        "Konvensinya baris disebut lebih dulu, lalu kolom: a_ij berarti elemen di baris i, kolom j.",
+        "Sebutkan barisnya dulu, baru kolomnya."
+      ],
+      [
+        2,
+        "Matriks berukuran 3 × 4 memiliki jumlah elemen sebanyak…",
+        [
+          "7",
+          "12",
+          "34",
+          "9"
+        ],
+        1,
+        "Jumlah elemen = jumlah baris × jumlah kolom = 3 × 4 = 12 elemen.",
+        "Kali baris dengan kolom."
+      ],
+      [
+        2,
+        "Ciri khas matriks identitas adalah…",
+        [
+          "Semua elemennya bernilai 1",
+          "Diagonal utamanya bernilai 1 dan elemen lain 0",
+          "Semua elemennya bernilai 0",
+          "Bentuknya selalu 2 × 2"
+        ],
+        1,
+        "Matriks identitas punya angka 1 di diagonal utama (dari kiri atas ke kanan bawah) dan 0 di semua posisi lain. Ia berperan seperti angka 1 dalam perkalian matriks.",
+        "Perhatikan diagonal dari kiri atas ke kanan bawah."
+      ],
+      [
+        3,
+        "Matriks A berukuran 2 × 3 dikalikan matriks B berukuran 3 × 4. Ukuran matriks hasilnya adalah…",
+        [
+          "2 × 4",
+          "3 × 3",
+          "2 × 3",
+          "Perkalian tidak bisa dilakukan"
+        ],
+        0,
+        "Perkalian A(m×n) dengan B(n×p) menghasilkan matriks m×p. Di sini 2 × 3 kali 3 × 4 menghasilkan 2 × 4. Angka tengah harus sama, angka luar jadi ukuran hasil.",
+        "Ambil angka paling luar dari kedua ukuran."
+      ],
+      [
+        3,
+        "Matriks jarang (sparse) yang hampir semua elemennya nol lebih hemat disimpan sebagai…",
+        [
+          "Array dua dimensi penuh seperti biasa",
+          "Daftar triplet berisi baris, kolom, dan nilai untuk elemen bukan nol saja",
+          "Satu string panjang",
+          "Sebuah stack"
+        ],
+        1,
+        "Menyimpan semua angka nol hanya membuang memori. Format triplet cukup mencatat posisi dan nilai elemen yang bukan nol, jadi jauh lebih hemat untuk matriks yang jarang terisi.",
+        "Buat apa menyimpan angka nol yang jumlahnya ribuan?"
+      ]
+    ],
+    "pointer": [
+      [
+        1,
+        "Sebuah pointer adalah variabel yang menyimpan…",
+        [
+          "Alamat memori",
+          "Hanya angka bulat biasa",
+          "Teks yang panjang",
+          "Hasil perhitungan terakhir"
+        ],
+        0,
+        "Pointer tidak menyimpan nilai data biasa, melainkan alamat di memori tempat data itu berada — seperti catatan nomor rumah, bukan rumahnya.",
+        "Pointer menunjuk lokasi, bukan isinya."
+      ],
+      [
+        1,
+        "Operator untuk mengambil alamat sebuah variabel dalam bahasa C adalah…",
+        [
+          "<code>*</code>",
+          "<code>&amp;</code>",
+          "<code>-&gt;</code>",
+          "<code>#</code>"
+        ],
+        1,
+        "Operator & (address-of) memberi alamat memori sebuah variabel, misalnya &x adalah alamat tempat x disimpan.",
+        "Simbolnya sama dengan kata \"dan\" di papan ketik."
+      ],
+      [
+        2,
+        "Jika pointer <code>p</code> menunjuk variabel <code>x</code>, maka <code>*p</code> adalah…",
+        [
+          "Alamat dari x",
+          "Nilai yang disimpan di x",
+          "Nama lain untuk x",
+          "Ukuran variabel x"
+        ],
+        1,
+        "Tanda * di depan pointer (dereference) mengambil nilai di alamat yang ditunjuk. Karena p menunjuk x, maka *p adalah isi x.",
+        "Bintang dipakai untuk melihat isi di alamat tujuan."
+      ],
+      [
+        2,
+        "Sebuah node dalam struktur data berantai umumnya berisi…",
+        [
+          "Hanya data saja",
+          "Data dan penunjuk ke node berikutnya",
+          "Hanya alamat tanpa data",
+          "Indeks array"
+        ],
+        1,
+        "Node adalah bungkusan berisi dua hal: data yang disimpan dan pointer ke node selanjutnya. Dari rangkaian node inilah struktur seperti linked list terbentuk.",
+        "Satu bagian isi, satu bagian petunjuk arah."
+      ],
+      [
+        3,
+        "Pointer yang bernilai NULL menandakan…",
+        [
+          "Menunjuk alamat dengan nilai tak hingga",
+          "Tidak sedang menunjuk ke alamat mana pun",
+          "Variabel yang ditunjuk sudah terhapus permanen",
+          "Menunjuk alamat acak yang valid"
+        ],
+        1,
+        "NULL adalah nilai khusus yang berarti pointer sedang tidak menunjuk apa-apa. Mengisi pointer dengan NULL lebih aman daripada membiarkannya berisi alamat acak.",
+        "NULL itu seperti alamat kosong yang disengaja."
+      ],
+      [
+        3,
+        "Risiko terbesar dari pointer yang dipakai sebelum diinisialisasi adalah…",
+        [
+          "Program mengakses alamat acak dan bisa crash",
+          "Program otomatis menjadi aman",
+          "Nilai variabel berubah jadi 0",
+          "Kompilasi pasti selalu gagal total"
+        ],
+        0,
+        "Pointer yang belum diisi menunjuk alamat acak (wild pointer). Membaca atau menulis lewat alamat itu bisa merusak data lain atau membuat program crash.",
+        "Alamat acak sama berbahayanya dengan alamat yang tidak dikenal."
+      ]
+    ],
+    "linkedlist": [
+      [
+        1,
+        "Linked list menyimpan elemen-elemennya dalam bentuk…",
+        [
+          "Node-node yang saling terhubung lewat pointer",
+          "Satu blok memori yang selalu berurutan",
+          "Baris dan kolom matriks",
+          "Berkas teks di penyimpanan"
+        ],
+        0,
+        "Setiap elemen dibungkus dalam node, dan setiap node menunjuk node berikutnya. Node-node ini tidak harus berurutan di memori.",
+        "Seperti gerbong kereta yang dikaitkan satu per satu."
+      ],
+      [
+        1,
+        "Node pertama dalam sebuah linked list disebut…",
+        [
+          "Tail",
+          "Head",
+          "Root",
+          "Top"
+        ],
+        1,
+        "Node pertama disebut head (kepala). Semua penelusuran linked list selalu dimulai dari head.",
+        "Namanya sama dengan kata \"kepala\" dalam bahasa Inggris."
+      ],
+      [
+        2,
+        "Keunggulan linked list dibandingkan array adalah…",
+        [
+          "Penyisipan dan penghapusan di tengah lebih mudah, tanpa menggeser banyak elemen",
+          "Akses acak berdasarkan indeks berkecepatan O(1)",
+          "Selalu lebih hemat memori dalam semua keadaan",
+          "Tidak membutuhkan pointer sama sekali"
+        ],
+        0,
+        "Untuk menyisipkan node, cukup ubah pointer node sebelum dan sesudahnya. Tidak ada elemen yang perlu digeser seperti pada array.",
+        "Cukup putus dan sambung kaitannya saja."
+      ],
+      [
+        2,
+        "Untuk mencapai node ke-5 pada singly linked list, yang harus dilakukan adalah…",
+        [
+          "Langsung melompat memakai indeks 5",
+          "Menelusuri dari head satu per satu sampai node ke-5",
+          "Mulai dari tail lalu mundur",
+          "Menghitung alamatnya dengan rumus"
+        ],
+        1,
+        "Linked list tidak punya akses acak. Satu-satunya jalan adalah mulai dari head lalu mengikuti pointer next node demi node: kompleksitasnya O(n).",
+        "Ikuti rantai dari mata rantai pertama."
+      ],
+      [
+        3,
+        "Hal yang membedakan doubly linked list dari singly linked list adalah setiap nodenya punya…",
+        [
+          "Dua buah data",
+          "Pointer next dan pointer prev",
+          "Dua buah head",
+          "Ukuran dua kali lebih besar"
+        ],
+        1,
+        "Doubly linked list menyimpan dua pointer di tiap node: next ke node berikutnya dan prev ke node sebelumnya, jadi bisa ditelusuri maju maupun mundur.",
+        "Bisa jalan dua arah."
+      ],
+      [
+        3,
+        "Kompleksitas waktu pencarian satu nilai pada linked list adalah…",
+        [
+          "O(1)",
+          "O(log n)",
+          "O(n)",
+          "O(n²)"
+        ],
+        2,
+        "Pencarian harus memeriksa node satu per satu dari head sampai nilai ditemukan atau daftar habis, jadi dalam kasus terburuk O(n).",
+        "Setiap node mungkin harus dicek."
+      ]
+    ],
+    "stackqueue": [
+      [
+        1,
+        "Stack (tumpukan) bekerja dengan prinsip…",
+        [
+          "FIFO — yang pertama masuk, pertama keluar",
+          "LIFO — yang terakhir masuk, pertama keluar",
+          "Urutan acak",
+          "Berdasarkan prioritas nilai"
+        ],
+        1,
+        "Stack bersifat LIFO (Last In, First Out): elemen yang terakhir ditumpuk adalah yang pertama diambil, seperti tumpukan piring.",
+        "Ingat tumpukan piring: yang di atas diambil duluan."
+      ],
+      [
+        1,
+        "Operasi untuk menambahkan elemen ke atas stack disebut…",
+        [
+          "Enqueue",
+          "Push",
+          "Insert head",
+          "Append"
+        ],
+        1,
+        "Menambah elemen ke stack disebut push, dan mengambil elemen teratas disebut pop. Melihat elemen teratas tanpa mengambilnya disebut peek.",
+        "Bahasa Inggrisnya \"mendorong masuk\"."
+      ],
+      [
+        2,
+        "Queue (antrean) bekerja dengan prinsip…",
+        [
+          "LIFO",
+          "FIFO — yang pertama masuk, pertama keluar",
+          "Berdasarkan nilai terbesar",
+          "Urutan dari tengah"
+        ],
+        1,
+        "Queue bersifat FIFO (First In, First Out) seperti antrean kasir: yang datang lebih dulu dilayani lebih dulu. Elemen masuk dari belakang (rear) dan keluar dari depan (front).",
+        "Seperti antrean di kasir."
+      ],
+      [
+        2,
+        "Struktur data yang paling cocok untuk fitur Undo pada editor teks adalah…",
+        [
+          "Queue",
+          "Stack",
+          "Graph",
+          "Matriks"
+        ],
+        1,
+        "Setiap aksi disimpan dengan push ke stack. Saat Undo ditekan, aksi terakhir yang di-pop — persis perilaku LIFO yang dibutuhkan.",
+        "Aksi terakhir harus dibatalkan paling dulu."
+      ],
+      [
+        3,
+        "Memeriksa keseimbangan tanda kurung pada sebuah ekspresi paling cocok memakai…",
+        [
+          "Stack",
+          "Queue",
+          "Array terurut",
+          "Tree"
+        ],
+        0,
+        "Setiap kurung buka di-push; setiap kurung tutup harus cocok dengan kurung buka terakhir yang belum tertutup — pola LIFO murni. Ekspresi seimbang jika stack kosong di akhir.",
+        "Kurung yang terakhir dibuka harus ditutup paling dulu."
+      ],
+      [
+        3,
+        "Pada penelusuran graph secara melebar (BFS), struktur data antrean yang dipakai adalah…",
+        [
+          "Stack",
+          "Queue",
+          "Matriks identitas",
+          "Hanya rekursi tanpa struktur bantu"
+        ],
+        1,
+        "BFS mengunjungi simpul lapis demi lapis. Queue memastikan simpul yang ditemukan lebih dulu dikunjungi lebih dulu, sesuai urutan lapisnya.",
+        "BFS berjalan lapis demi lapis, seperti antrean."
+      ]
+    ],
+    "tree": [
+      [
+        1,
+        "Node paling atas dalam sebuah tree disebut…",
+        [
+          "Leaf",
+          "Root",
+          "Branch",
+          "Child"
+        ],
+        1,
+        "Root (akar) adalah node paling atas dan satu-satunya node yang tidak punya induk. Semua penelusuran tree dimulai dari sini.",
+        "Dalam gambar tree, akarnya justru di atas."
+      ],
+      [
+        1,
+        "Node yang tidak memiliki anak sama sekali disebut…",
+        [
+          "Root",
+          "Daun (leaf)",
+          "Induk",
+          "Saudara (sibling)"
+        ],
+        1,
+        "Node tanpa anak disebut daun atau leaf. Node yang punya anak disebut node internal.",
+        "Posisinya di ujung-ujung cabang."
+      ],
+      [
+        2,
+        "Pada binary tree, setiap node memiliki anak paling banyak…",
+        [
+          "1",
+          "2",
+          "3",
+          "Tidak terbatas"
+        ],
+        1,
+        "Sesuai namanya, binary tree membatasi setiap node punya maksimal dua anak: anak kiri dan anak kanan.",
+        "\"Binary\" berarti dua."
+      ],
+      [
+        2,
+        "Traversal inorder pada binary search tree menghasilkan data yang…",
+        [
+          "Terurut naik",
+          "Selalu acak",
+          "Terurut turun dalam semua kasus",
+          "Diurutkan per level"
+        ],
+        0,
+        "Inorder mengunjungi anak kiri, lalu node, lalu anak kanan. Karena BST menaruh nilai lebih kecil di kiri dan lebih besar di kanan, hasil inorder selalu terurut naik.",
+        "Kiri dulu, tengah, lalu kanan."
+      ],
+      [
+        3,
+        "Jika tinggi tree dihitung dari jumlah sisi (edge), tinggi tree yang hanya berisi root adalah…",
+        [
+          "0",
+          "1",
+          "2",
+          "-1"
+        ],
+        0,
+        "Root sendirian belum punya sisi ke node mana pun, jadi tingginya 0 sisi. Konvensi lain menghitung jumlah node, tapi dengan hitungan sisi jawabannya 0.",
+        "Belum ada sisi yang menghubungkan apa pun."
+      ],
+      [
+        3,
+        "Traversal level-order (BFS) pada tree umumnya dibantu oleh struktur…",
+        [
+          "Stack",
+          "Queue",
+          "Matriks",
+          "Tidak perlu struktur bantu sama sekali"
+        ],
+        1,
+        "Level-order mengunjungi node lapis demi lapis dari atas. Queue menjaga urutan kunjungan: node yang ditemukan lebih dulu dikunjungi lebih dulu.",
+        "Sama seperti BFS pada graph."
+      ]
+    ],
+    "graph": [
+      [
+        1,
+        "Sebuah graph terdiri dari kumpulan…",
+        [
+          "Simpul (vertex) dan sisi (edge)",
+          "Baris dan kolom",
+          "Push dan pop",
+          "Root dan daun saja"
+        ],
+        0,
+        "Graph tersusun dari simpul yang mewakili objek, dan sisi yang menghubungkan pasangan simpul sebagai relasi di antara mereka.",
+        "Titik-titik yang dihubungkan garis."
+      ],
+      [
+        1,
+        "Graph yang sisinya memiliki arah disebut graph…",
+        [
+          "Tak berarah",
+          "Berarah (directed)",
+          "Berbobot",
+          "Lengkap"
+        ],
+        1,
+        "Pada graph berarah, sisi punya arah dari satu simpul ke simpul lain — misalnya jalan satu arah. Graph tak berarah sisinya bisa dilalui dua arah.",
+        "Ada panahnya atau tidak."
+      ],
+      [
+        2,
+        "Untuk graph dengan n simpul, matriks ketetanggaan (adjacency matrix) berukuran…",
+        [
+          "n",
+          "n × n",
+          "2n",
+          "n log n"
+        ],
+        1,
+        "Matriks ketetanggaan berukuran n × n: baris dan kolom sama-sama mewakili simpul, dan sel berisi 1 jika ada sisi di antara keduanya, 0 jika tidak.",
+        "Satu baris dan satu kolom untuk setiap simpul."
+      ],
+      [
+        2,
+        "Contoh penerapan graph dalam kehidupan nyata adalah…",
+        [
+          "Peta jalan antarkota dan jaringan pertemanan",
+          "Antrean di kasir",
+          "Tumpukan buku di meja",
+          "Susunan rak perpustakaan"
+        ],
+        0,
+        "Kota adalah simpul dan jalan adalah sisi; pada jaringan sosial, orang adalah simpul dan pertemanan adalah sisi. Keduanya hubungan antarobjek — persis model graph.",
+        "Cari yang isinya hubungan antarobjek."
+      ],
+      [
+        3,
+        "Penelusuran graph secara mendalam (DFS) umumnya dibantu oleh struktur…",
+        [
+          "Stack",
+          "Queue",
+          "Matriks identitas",
+          "Hash saja tanpa struktur lain"
+        ],
+        0,
+        "DFS menelusuri satu jalur sedalam mungkin sebelum mundur. Stack (atau tumpukan panggilan rekursi) menyimpan simpul yang menunggu untuk dikunjungi saat mundur.",
+        "DFS masuk sedalam-dalamnya dulu."
+      ],
+      [
+        3,
+        "Banyaknya sisi pada graph lengkap tak berarah dengan n simpul adalah…",
+        [
+          "n",
+          "n(n-1)/2",
+          "n²",
+          "2n"
+        ],
+        1,
+        "Setiap simpul terhubung ke n-1 simpul lain, total n(n-1) hubungan; karena setiap sisi terhitung dua kali, hasilnya n(n-1)/2.",
+        "Setiap pasang simpul punya tepat satu sisi."
+      ]
+    ]
+  },
+  "BADGES": [
+    {
+      "id": "langkah-pertama",
+      "nama": "Langkah Pertama",
+      "ikon": "bintang",
+      "warna": "#F97316",
+      "latar": "#FFEDD5",
+      "syarat": "Selesaikan sesi latihan pertamamu"
+    },
+    {
+      "id": "penjelajah",
+      "nama": "Penjelajah Topik",
+      "ikon": "topik",
+      "warna": "#2563EB",
+      "latar": "#DBEAFE",
+      "syarat": "Coba latihan di 4 topik berbeda"
+    },
+    {
+      "id": "sempurna",
+      "nama": "Tanpa Cela",
+      "ikon": "target",
+      "warna": "#0E7C7B",
+      "latar": "#E6F6F5",
+      "syarat": "Selesaikan satu sesi latihan tanpa jawaban salah"
+    },
+    {
+      "id": "topik-tuntas",
+      "nama": "Topik Pertama Tuntas",
+      "ikon": "trofi",
+      "warna": "#CA8A04",
+      "latar": "#FEF9C3",
+      "syarat": "Kuasai semua soal di satu topik"
+    },
+    {
+      "id": "lulus-ujian",
+      "nama": "Lulus Ujian",
+      "ikon": "ujian",
+      "warna": "#A855F7",
+      "latar": "#F3E8FF",
+      "syarat": "Dapatkan nilai ujian minimal 70"
+    },
+    {
+      "id": "pengulangan-bersih",
+      "nama": "Bersih-Bersih",
+      "ikon": "ulang",
+      "warna": "#0284C7",
+      "latar": "#E0F2FE",
+      "syarat": "Selesaikan sesi pengulangan sampai tidak ada soal tersisa"
+    },
+    {
+      "id": "level-3",
+      "nama": "Naik Kelas",
+      "ikon": "api",
+      "warna": "#EA580C",
+      "latar": "#FFEDD5",
+      "syarat": "Capai level 3"
+    },
+    {
+      "id": "streak-7",
+      "nama": "7 Hari Beruntun",
+      "ikon": "api",
+      "warna": "#EF4444",
+      "latar": "#FEF2F2",
+      "syarat": "Belajar 7 hari berturut-turut"
+    }
+  ]
+}
